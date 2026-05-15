@@ -1,0 +1,28 @@
+{
+  "virtualPath": "",
+  "rdbms": {
+    "postgres-hopdb": {
+      "databaseName": "hopdb",
+      "pluginId": "POSTGRESQL",
+      "accessType": 0,
+      "hostname": "postgres",
+      "password": "hopsenha",
+      "pluginName": "PostgreSQL",
+      "port": "5432",
+      "driverClassName": "org.postgresql.Driver",
+      "attributes": {
+        "SUPPORTS_TIMESTAMP_DATA_TYPE": "Y",
+        "SUPPORTS_BOOLEAN_DATA_TYPE": "Y",
+        "FORCE_IDENTIFIERS_TO_LOWERCASE": "N",
+        "FORCE_IDENTIFIERS_TO_UPPERCASE": "N",
+        "PRESERVE_RESERVED_WORD_CASE": "Y",
+        "QUOTE_ALL_FIELDS": "N",
+        "SQL_CONNECT": "",
+        "PREFERRED_SCHEMA_NAME": "public"
+      },
+      "manualUrl": "",
+      "username": "hopuser"
+    }
+  },
+  "name": "postgres-hopdb"
+}
